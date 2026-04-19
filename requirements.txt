@@ -1,0 +1,10 @@
+# Core LLM SDK
+anthropic>=0.25.0
+
+# PDF reading (Part A – read_file)
+pdfplumber>=0.10.0
+
+# DOCX reading (Part A – read_file)
+python-docx>=1.1.0
+
+python-dotenv>=1.0.0

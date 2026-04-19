@@ -1,0 +1,28 @@
+Jane Smith
+Data Scientist | jane.smith@email.com | linkedin.com/in/janesmith
+
+SUMMARY
+-------
+Data scientist with 5 years of experience in machine learning, statistical modelling, and Python-based data pipelines.
+
+EXPERIENCE
+----------
+Lead Data Scientist – DataDriven Inc. (2020–Present)
+• Designed ML models (XGBoost, LightGBM) improving churn prediction by 18 %
+• Built end-to-end Python ETL pipelines using Airflow and Pandas
+• Delivered executive dashboards in Tableau and Power BI
+
+Data Analyst – Analytics Co. (2018–2020)
+• Wrote complex SQL queries against 10 TB+ data warehouses
+• Created A/B testing frameworks in Python
+
+SKILLS
+------
+Languages : Python, R, SQL
+Libraries : scikit-learn, TensorFlow, Pandas, NumPy, Matplotlib
+Platforms : AWS SageMaker, Databricks, Snowflake
+
+EDUCATION
+---------
+M.Sc. Statistics – Tech University (2018)
+B.Sc. Mathematics – State College (2016)

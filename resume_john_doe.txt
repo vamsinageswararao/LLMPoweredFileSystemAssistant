@@ -1,0 +1,27 @@
+John Doe
+Software Engineer | john.doe@email.com | github.com/johndoe
+
+EXPERIENCE
+----------
+Senior Software Engineer – TechCorp (2021–Present)
+• Built REST APIs in Python (FastAPI) serving 2M+ daily requests
+• Reduced pipeline latency 40 % by optimising SQL queries
+• Mentored 3 junior engineers on best practices
+
+Software Engineer – StartupXYZ (2018–2021)
+• Developed React + Node.js dashboards for real-time analytics
+• Automated CI/CD with GitHub Actions and Docker
+
+SKILLS
+------
+Languages : Python, JavaScript, TypeScript, SQL
+Frameworks: FastAPI, Django, React, Node.js
+Tools     : Docker, Kubernetes, PostgreSQL, Redis, Git
+
+EDUCATION
+---------
+B.Sc. Computer Science – State University (2018)
+
+CERTIFICATIONS
+--------------
+AWS Certified Developer – Associate (2022)
